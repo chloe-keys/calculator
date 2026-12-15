@@ -17,22 +17,42 @@ submit the final CI run as a separate PDF or screenshot.
 ## 1. Starting point and Git review
 
 - Starting commit: df24e72aa60f7f7d1ca44aa592b0e21e9d47f534
-- Reused lab files, tests and examples: [identify and acknowledge]
+- Reused lab files, tests and examples: batch_calculator.py, batch_runner.py, calculator.py, check.sh, ci.yml, Dockerfile, EVIDENCE.md, exam.uraz, math_exam.py, README.md, REQUIREMENTS.md, requirements-dev.txt, test_batch_calculator.py, test_calculator.py, watch_deployment.py, .gitignore, .Rhistory
 - Feature branch and PR: [name, URL and saved PR file in evidence/]
+///////////////////
 - Self-review: [what you checked in the diff and the outcome]
+///////////////
 
 ## 2. Test failure, diagnosis and fix
 
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
+- Requirement and retained test: 
+R: R1
+File: test_batch_calculator.py
+Function: test_procession_calculation()
+- Expected result and actual failure: "OK", 5, "" would have been returned if the test was successful, however error code 'NotImplementedError' was received.
+- Before/fix commits: 
+Before: f7bba4b840e840d38a071dff08adec476aa89499
+After: 1536666fea03f2d3a921aeeb071fbd1d30d0bcd9
+- Failing/passing local runs:
+Command: pytest
+Failing outcome: NotImplementedError
+Failing log path: evidence/local-before.txt
+Passing outcome: "OK", 5, ""
+Passing log path: evidence/local-after.txt
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
+Failed CI URL: https://github.com/chloe-keys/calculator/actions/runs/49415155847
+Failed CI hash: f7bba4b
+Passing CI URL: https://github.com/chloe-keys/calculator/actions/runs/49530303928
+Passing CI hash: 1536666
 - CI diagnosis: [event, runner, job, failed step and useful log message]
-- Cause and implementation fix: [explain what changed and why]
+Event: push to main
+Runner: ubuntu-latest
+Job: tests
+Failed step: run the tests
+- Cause and implementation fix: The problem was I had no yet implemented process_calculation so I implemented it, which fixed the problems.
 
 ## 3. Repeatable checks and local hook
 

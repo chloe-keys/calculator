@@ -1,0 +1,11 @@
+#!/bin/sh
+
+./check.sh
+
+if [ $? -ne 0 ]; then
+    echo "pre-commit checks failed"
+    exit 1
+fi
+
+echo "pre-commit checks passed"
+exit 0 

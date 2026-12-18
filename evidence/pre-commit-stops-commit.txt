@@ -1,0 +1,45 @@
+=== Calculator quality gate ===
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /opt/python-venv/sccm-4910/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/keysc/h-drive/dev-ops/calculator
+collecting ... collected 7 items
+
+test_batch_calculator.py::test_process_calculation FAILED                [ 14%]
+test_calculator.py::test_add FAILED                                      [ 28%]
+test_calculator.py::test_subtract PASSED                                 [ 42%]
+test_calculator.py::test_multiply PASSED                                 [ 57%]
+test_calculator.py::test_divide PASSED                                   [ 71%]
+test_calculator.py::test_divide_uneven PASSED                            [ 85%]
+test_calculator.py::test_circleArea PASSED                               [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_process_calculation ___________________________
+
+    def test_process_calculation():
+>   	assert process_calculation("add", "2", "3") == ("OK", 5, "")
+E    AssertionError: assert ('OK', -1.0, '') == ('OK', 5, '')
+E      
+E      At index 1 diff: -1.0 != 5
+E      
+E      Full diff:
+E        (
+E            'OK',
+E      -     5,...
+E      
+E      ...Full output truncated (3 lines hidden), use '-vv' to show
+
+test_batch_calculator.py:5: AssertionError
+___________________________________ test_add ___________________________________
+
+    def test_add():
+>   	assert add(2, 3) == 5
+E    assert -1 == 5
+E     +  where -1 = add(2, 3)
+
+test_calculator.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_batch_calculator.py::test_process_calculation - AssertionError: a...
+FAILED test_calculator.py::test_add - assert -1 == 5
+========================= 2 failed, 5 passed in 0.17s ==========================
+pre-commit checks failed

@@ -20,3 +20,12 @@ In the terminal use the command "python3 batch_runner.py inputData results.csv",
 
 Give git permission to execute the hook by running this command in the terminal: "chmod +x hooks/pre-commit"
 Tell git to look inside your hooks folder rather than inside .git/hooks using this command: "git config core.hooksPath hooks"
+
+## Reuse acknowledgements
+
+I am reusing the calcualtor.py, test_calculator.py, ci.yml  and check.sh files created in lab tasks.
+The data folder was provided by teachers.
+
+#AI-use declaration
+
+I have not used AI for any coding or writing elements of the project. I have only used AI to explain the brief given to us in clearer wording.

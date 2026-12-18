@@ -41,5 +41,5 @@ test_calculator.py:4: AssertionError
 =========================== short test summary info ============================
 FAILED test_batch_calculator.py::test_process_calculation - AssertionError: a...
 FAILED test_calculator.py::test_add - assert -1 == 5
-========================= 2 failed, 5 passed in 0.17s ==========================
+========================= 2 failed, 5 passed in 0.16s ==========================
 pre-commit checks failed

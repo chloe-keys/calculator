@@ -5,3 +5,11 @@ Add, subtract, multiply and divide two numbers; display the result.
 From Week 3: python3 calculator.py
 Enter the first number, operator (+ - * /), then second number.
 The program prints Result: followed by the answer.
+
+## Coursework
+
+The extension I am making to the calculator allows a batch of calculations in a CSV file to be processed at once. 
+The batch calculator must continue to process calculations even if a previous calculation contains an error such as invalid operator or division by zero.
+I am reusing the python file I used to make the original calculator (calculator.py) and the file used to test it (test_calculator.py).
+I am also using the lab supplied continuous integration, deployment and release yml files.
+

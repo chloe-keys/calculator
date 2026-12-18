@@ -19,7 +19,8 @@ submit the final CI run as a separate PDF or screenshot.
 - Starting commit: df24e72aa60f7f7d1ca44aa592b0e21e9d47f534
 - Reused lab files, tests and examples: batch_calculator.py, batch_runner.py, calculator.py, check.sh, ci.yml, Dockerfile, EVIDENCE.md, exam.uraz, math_exam.py, README.md, REQUIREMENTS.md, requirements-dev.txt, test_batch_calculator.py, test_calculator.py, watch_deployment.py, .gitignore, .Rhistory
 - Feature branch and PR: [name, URL and saved PR file in evidence/]
-///////////////////
+Name: coursework
+URL: github.com/chloe-keys/calculator/tree/coursework
 - Self-review: [what you checked in the diff and the outcome]
 ///////////////
 
@@ -29,7 +30,7 @@ Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
 - Requirement and retained test: 
-R: R1
+Rs: R1, R2
 File: test_batch_calculator.py
 Function: test_procession_calculation()
 - Expected result and actual failure: "OK", 5, "" would have been returned if the test was successful, however error code 'NotImplementedError' was received.

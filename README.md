@@ -13,7 +13,7 @@ The batch calculator must continue to process calculations even if a previous ca
 I am reusing the python file I used to make the original calculator (calculator.py) and the file used to test it (test_calculator.py).
 I am also using the lab supplied continuous integration, deployment and release yml files.
 
-## What you need to do
+## Enabling pre-commit checks
 
 Give git permission to execute the hook by running this command in the terminal: "chmod +x hooks/pre-commit"
 Tell git to look inside your hooks folder rather than inside .git/hooks using this command: "git config core.hooksPath hooks"

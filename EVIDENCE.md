@@ -43,12 +43,14 @@ Failing outcome: NotImplementedError
 Failing log path: evidence/local-before.txt
 Passing outcome: "OK", 5, ""
 Passing log path: evidence/local-after.txt
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
+- Failing/passing CI runs: 
 Failed CI URL: https://github.com/chloe-keys/calculator/actions/runs/49415155847
 Failed CI hash: f7bba4b
+Failure file path: evidence/ci-before.pdf
 Passing CI URL: https://github.com/chloe-keys/calculator/actions/runs/49530303928
 Passing CI hash: 1536666
-- CI diagnosis: [event, runner, job, failed step and useful log message]
+Passing file path: evidence/ci-after.pdf
+- CI diagnosis:
 Event: push to main
 Runner: ubuntu-latest
 Job: tests
@@ -58,9 +60,14 @@ Failed step: run the tests
 ## 3. Repeatable checks and local hook
 
 - Common check script: [path and invocation used locally and in CI]
+Path: check.sh
 - Prerequisites and hook installation: [commands or README reference]
+README.md URL: https:///github.com/chloe-keys/calculator/blob/main/README.md
 - Blocked commit attempt: [short transcript, base commit and working-tree state]
-- Permitted commit after the fix: [short transcript and resulting hash]
+Failed commit output path: evidence/pre-commit-stops-commit.txt
+- Permitted commit after the fix:
+Allowed commit output path: evidence/pre-commit-allows-commit.txt
+Hash: e582c2f643b594496760f7108dfcd19623b904fa
 - Hook limitations and independent CI checks: [your explanation]
 
 The hook may use the same failure case as section 2 or another case. A blocked

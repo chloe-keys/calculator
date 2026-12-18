@@ -13,7 +13,10 @@ The batch calculator must continue to process calculations even if a previous ca
 I am reusing the python file I used to make the original calculator (calculator.py) and the file used to test it (test_calculator.py).
 I am also using the lab supplied continuous integration, deployment and release yml files.
 
-## Enabling pre-commit checks
+## How to run batch runner
+In the terminal use the command "python3 batch_runner.py inputData results.csv", where inputData is replaced by a CSV file containing the desired calculations and results.csv is a csv file where you would like the results to be stored.
+
+## Hook setup
 
 Give git permission to execute the hook by running this command in the terminal: "chmod +x hooks/pre-commit"
 Tell git to look inside your hooks folder rather than inside .git/hooks using this command: "git config core.hooksPath hooks"

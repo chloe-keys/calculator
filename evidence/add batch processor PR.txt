@@ -1,0 +1,6 @@
+add_batch_processor_PR review
+
+Created the test_batch_processor file and added a test to see if the batch processor accepted a simple addition calculation.
+Implemented the batch processor.
+Added more tests to test_batch_processor to ensure the correct error messages are returned and there is a priority order. For example, if there is a INVALID_NUMBER error and DIVISON_BY_ZERO error, INVALID_NUMBER takes priority and that error code is returned.
+Added evidence to the evidence folder and EVIDENCE.md
